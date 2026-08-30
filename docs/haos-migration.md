@@ -47,9 +47,11 @@
 <DocImage class="image" src="/images/haos-loading.png" webp-src="/images/haos-loading.webp" alt="Загрузка HAOS" />
 
 ::: tip Примечание
-Доступ к веб-интерфейсу Home Assistant по адресу [umdu.local:8123](http://umdu.local:8123)
+Доступ к веб-интерфейсу Home Assistant по адресу [umdu.local](http://umdu.local)
 :::
 ::: warning Внимание
+Начиная с Home Assistant 2026.8 новые установки Home Assistant OS используют порт `80`; раньше использовался порт `8123`.
+
 Запуск веб интерфейса занимает около 5 мин
 
 Полная установка системы занимает около 20 мин
