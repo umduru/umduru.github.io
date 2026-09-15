@@ -51,7 +51,6 @@ oninput="(function(v){const val=(v||'').toLowerCase().trim();document.querySelec
     <tr><td>WEST</td><td>WAC-xx</td></tr>
     <tr><td>Wigmore</td><td>WMS-xx</td></tr>
     <tr><td>Yuejin</td><td>KFR-xx</td></tr>
-    <tr><td>Zanussi</td><td>ZACS-xx H/N1</td></tr>
     <tr><td>Бирюса</td><td>B-xxDPR/B-xxDPQ, B-xxFIR/B-xxFIQ</td></tr>
     <tr><td>Лориот</td><td>LAC-xxASM/LAC-xxAS, LAC-xxSSM/LAC-xxSS</td></tr>
     <tr><td>РБТ</td><td>RAC-xxHNxx</td></tr>
@@ -81,6 +80,7 @@ oninput="(function(v){const val=(v||'').toLowerCase().trim();document.querySelec
     <tr><td>QLIMA</td><td>SC-JAxx</td></tr>
     <tr><td>Royal Clima</td><td>Triumph Inverter RCI-TMxxHN</td></tr>
     <tr><td>Toshiba</td><td>RAC-WKxxESCWRU</td></tr>
+    <tr><td>Zanussi</td><td>ZACS-09</td></tr>
     <tr><td>Airwell / Ferroli / YORK</td><td>Совместимые линейки (см. таблицу; серии зависят от подбренда/рынка)</td></tr>
   </tbody>
 </table>
