@@ -1,5 +1,12 @@
 # Установка HACS в Home Assistant
-Инструкция предназначена для пользователей umdu k1 и Home Assistant Supervised.
+
+Сначала проверьте версию **Home Assistant Core** (не версию Home Assistant OS) в [сведениях о системе](https://www.home-assistant.io/more-info/system-information/).
+
+::: tip Home Assistant Core 2026.11 и новее
+HACS уже встроен в Home Assistant как **Marketplace**. Под учётной записью администратора откройте **Настройки → Marketplace**. Отдельно устанавливать HACS не нужно. Если HACS был установлен до обновления, ранее установленные материалы и добавленные репозитории переносятся автоматически. Подробнее в [документации Marketplace](https://www.home-assistant.io/integrations/marketplace/).
+:::
+
+Шаги ниже предназначены для **Home Assistant Core 2026.10 и более ранних версий** на umdu k1 с HAOS или на существующей установке Home Assistant Supervised.
 
 ## Установка HACS
 
@@ -19,7 +26,7 @@
 
 
 3. В появившемся окне подтвердите добавление репозитория (если использовали быстрый способ).
-4. Найдите HACS в списке дополнений и установите его.
+4. Найдите **Get HACS** в списке дополнений и установите его.
 
 <DocImage class="image" src="/images/hacs_get.png" webp-src="/images/hacs_get.webp" alt="Hacs установка" />
 
